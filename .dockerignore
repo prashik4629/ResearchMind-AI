@@ -1,0 +1,6 @@
+.env
+.env.*
+.venv
+.rag_cache
+__pycache__
+.git

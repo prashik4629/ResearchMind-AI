@@ -1,0 +1,27 @@
+[project]
+name = "researchmind-ai"
+version = "1.0.0"
+description = "Local-first adaptive research assistant"
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+  "langgraph>=0.6.5,<0.7",
+  "typing-extensions>=4.12,<5",
+  "langchain-groq==0.3.8",
+  "langchain-core>=0.3.74,<1",
+  "sentence-transformers>=5.0,<6",
+  "faiss-cpu>=1.12,<2",
+  "numpy>=1.26,<3",
+  "rank-bm25==0.2.2",
+  "pypdf>=6,<7",
+  "pymupdf>=1.26,<2",
+  "beautifulsoup4>=4.13,<5",
+  "requests>=2.32.4,<3",
+  "python-dotenv>=1.1,<2",
+  "pillow>=11,<13",
+  "streamlit>=1.48,<2",
+  "fastapi>=0.115,<1",
+  "uvicorn>=0.34,<1",
+]
+[tool.uv]
+package = false
